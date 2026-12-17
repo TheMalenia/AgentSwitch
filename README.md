@@ -1,4 +1,4 @@
-# AgentSwitch
+![AgentSwitch menu bar preview with sample Personal and Work profiles, usage limits and Gemini model selection](assets/agentswitch.png)
 
 A macOS menu bar app for switching ChatGPT accounts in Codex, checking remaining usage, and choosing a Gemini model for optional second opinions.
 
