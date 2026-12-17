@@ -1,0 +1,15 @@
+# Public source allowlist. Add new paths explicitly after review.
+*
+!/.gitignore
+!/README.md
+!/AgentSwitch.swift
+!/ProfileNameDialog.swift
+!/Profiles.swift
+!/Shared.swift
+!/Gemini.swift
+!/Checks.swift
+!/DialogChecks.swift
+!/build.sh
+!/test.sh
+!/test_gemini.py
+!/gemini_tool.py
